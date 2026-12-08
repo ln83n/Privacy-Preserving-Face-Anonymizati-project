@@ -92,7 +92,7 @@ Open the Google Colab notebook and execute the cells in order.
 
 The project uses the CelebA dataset:
 
-`zuozhaorui/celeba`
+[`zuozhaorui/celeba`](https://www.kaggle.com/datasets/zuozhaorui/celeba)
 
 ## Project Results
 
