@@ -1,0 +1,12 @@
+# config.yaml - settings for main.py (command-line flags override these)
+
+# --- Anonymization -----------------------------------------------------
+method: gaussian        # gaussian | pixelate | solid
+padding: 0.20           # expand each detected box by this ratio on every side
+blur_kernel: 51         # Gaussian kernel size (odd). Larger = stronger blur. Fixed in pixels, NOT relative to face size
+pixelation_scale: 0.08  # pixelate: shrink factor before enlarging. Smaller = bigger blocks = stronger
+
+# --- Haar Cascade detection ---------------------------------------------
+scale_factor: 1.1       # pyramid step. Smaller (1.05) = more scales, finds more faces, slower
+min_neighbors: 5        # candidate boxes needed to accept a face. Lower (3) = fewer misses, more false alarms
+min_face_size: 30       # smallest face in pixels. Faces smaller than this are never detected
