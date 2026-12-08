@@ -1,0 +1,4 @@
+resolution,frames,detect_ms,mask_ms,pipeline_fps,faces_per_frame
+720p (1280x720),30,706.84,10.85,1.39,2.7
+1080p (1920x1080),30,1491.47,23.14,0.66,4.5
+native (1920x1080),30,1535.86,22.78,0.64,4.5

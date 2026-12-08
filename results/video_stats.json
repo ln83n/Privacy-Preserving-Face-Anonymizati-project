@@ -1,0 +1,22 @@
+{
+  "input": "vid2 (2).mp4",
+  "output": "/content/face_anonymization_project/results/videos/vid2 (2)_gaussian_anonymized.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 29.97002997002997,
+  "metadata_frames": 291,
+  "processed_frames": 225,
+  "frames_not_processed": 66,
+  "faces_detected_total": 800,
+  "mean_faces_per_frame": 3.5555555555555554,
+  "frames_with_zero_detections": 5,
+  "detection_seconds": 337.38268041800256,
+  "anonymization_seconds": 4.159182928997325,
+  "other_seconds": 6.130683915000191,
+  "elapsed_seconds": 347.6725472620001,
+  "processing_fps": 0.6471606739500311,
+  "frame_coverage": 0.7731958762886598,
+  "method": "gaussian",
+  "frame_skip": 1,
+  "full_run": true
+}

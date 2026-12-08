@@ -1,0 +1,8 @@
+frame,detector_outputs,visible_faces_manual,unmasked_visible_faces,notes
+review_frame_000000.jpg,4,3,0,All 3 actual faces detected and anonymized; 1 false positive on a tree.
+review_frame_000041.jpg,2,1,1,One actual face was missed; both detector outputs were false positives.
+review_frame_000082.jpg,3,0,0,No actual visible faces; 3 false-positive detections.
+review_frame_000124.jpg,5,2,0,Both actual faces detected and anonymized; 3 additional detections to verify.
+review_frame_000165.jpg,3,4,2,2 faces detected and anonymized; 2 actual faces missed; 1 false positive.
+review_frame_000207.jpg,8,5,0,"All 5 actual faces detected and anonymized; 3 false positives, including a hand."
+TOTAL,25,15,3,Leak rate = 20.0%
