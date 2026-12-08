@@ -88,7 +88,7 @@ Command-line arguments can override configuration settings.
 
 Open the Google Colab notebook and execute the cells in order.
 
-**Notebook:** [Face Anonymization Colab Notebook](Face_Anonymization_Colab_Notebook_Final.ipynb)
+**Notebook:** [Face Anonymization Colab Notebook](https://colab.research.google.com/drive/1rBPC_lHrBXCJ-GDsvq5zLaF6KgEvuIIn#scrollTo=7f068426)
 
 The project uses the CelebA dataset:
 
