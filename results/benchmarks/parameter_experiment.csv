@@ -1,0 +1,4 @@
+setting,scaleFactor,minNeighbors,minSize,images_tested,total_detections,mean_per_image,images_with_zero_detections
+More permissive,1.05,3,20x20,50,55,1.1,1
+Default,1.1,5,30x30,50,49,0.98,1
+More selective,1.2,7,40x40,50,46,0.92,4
