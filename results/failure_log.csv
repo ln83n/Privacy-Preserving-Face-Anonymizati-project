@@ -1,6 +1,0 @@
-scenario,observed_result,likely_reason
-"Frontal face, good lighting",All 3 actual faces detected and anonymized in frame 0; one false positive on a tree.,Frontal faces under clear lighting provide a favorable detection condition.
-Side profile / turned away,One actual face was missed in frame 41.,Haar frontal-face detector is less effective when faces are turned away.
-Small / distant face,Two actual faces were missed in frame 165; small or distant faces may be difficult to detect.,Small faces contain fewer pixels and may fall below the minimum detection size.
-Partial occlusion,Not independently verified in the reviewed sample.,Occluded facial features can reduce the visual information available for detection.
-Crowded scene,"Five actual faces detected in frame 207, with three additional false-positive detections, including a hand.","Multiple people, overlapping regions, and background objects can cause false detections."
